@@ -1,4 +1,3 @@
-
 <?php
 // Protect this page using the shared student security guard
 require_once __DIR__ . '/student_guard.php';
